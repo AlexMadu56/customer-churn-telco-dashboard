@@ -40,9 +40,6 @@ jobs:
       - name: Build dashboard
         run: npm run build
 
-            - name: Configure GitHub Pages
-        uses: actions/configure-pages@v5
-
       - name: Upload production files
         uses: actions/upload-pages-artifact@v3
         with:
